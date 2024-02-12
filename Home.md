@@ -8,3 +8,5 @@
 
 
 ![image](https://github.com/sarahvar/Learn-home/assets/100738177/ffde223f-aec6-4038-8710-eacf388ca985)
+
+J'ai réaliser une maquette figma et un Kanban afin de mettre en forme les attentes du client et définir ses besoins pour créer un site optimale pour les utilisateurs
