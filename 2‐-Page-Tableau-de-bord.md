@@ -8,7 +8,7 @@ Permets aux utilisateurs d'avoir un aperçu général sur le calendrier avec les
 **Scènario nominal :**
 ### En tant qu'apprenant, je veux voir mes évenements sur mon agenda
 
-1. Etant sur la page Tableau de bord
+1. Etant sur la page Tableau-de-bord.html
 2. Je peux voir mon calendrier à gauche de mon écran
 3. Je veux accéder à la page de mon calendrier 
 4. Je clique sur le bouton "Ouvrir calendrier"
@@ -17,7 +17,7 @@ Permets aux utilisateurs d'avoir un aperçu général sur le calendrier avec les
 **Scènario alternative 1:**
 ### L'utilisateur veut voir ses messages non-lus
 
-1. Etant sur la page Tableau de bord
+1. Etant sur la page Tableau-de-bord.html
 2. Je peux voir mes messages non-lus sur en haut à droite de mon tableau de bord
 3. Je veux aller sur ma messagerie
 4. Je clique sur la notification de mes messages non-lus
