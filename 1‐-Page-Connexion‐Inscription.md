@@ -39,7 +39,8 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 7. Je modifie et confirme mon mot de passe
 8. Alors je suis de retour sur la page de connection 
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/ea7b6b76-54bb-45b7-97ef-e3e83a17fd21)
+![image](https://github.com/sarahvar/Learn-home/assets/100738177/e66d3cbe-d2ea-4934-81c7-43c944e4bb88)
+
 
 
 
