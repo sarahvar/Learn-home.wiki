@@ -1,0 +1,70 @@
+
+Objectif: 
+
+Permets aux utilisateurs d'avoir un aperçu général sur le calendrier avec les prochains évenements, les messages non-lus et les tâches à finir. Et permets d'accéder directement à ces pages.
+
+## User Stories
+
+**Scènario nominal :**
+### En tant qu'apprenant, je veux voir mes évenements sur mon agenda
+
+1. Etant sur la page Tableau de bord
+2. Je peux voir mon calendrier à gauche de mon écran
+3. Je veux accéder à la page de mon calendrier 
+4. Je clique sur le bouton "Ouvrir calendrier"
+5. Je suis sur mon calendrier 
+
+**Scènario alternative 1:**
+### L'utilisateur veut voir ses messages non-lus
+
+1. Etant sur la page Tableau de bord
+2. Je peux voir mes messages non-lus sur en haut à droite de mon tableau de bord
+3. Je veux aller sur ma messagerie
+4. Je clique sur la notification de mes messages non-lus
+
+**Scènario alternative 2:**
+### L'utilsateur veut voir ses tâches à finir
+
+1. Etant sur la page Tableau de bord
+2. Je peux voir mes tâches à finir sur la partie droite de mon écran
+3. Je veux accèder à ma page gestionnaire de tâches 
+4. Je clique sur le bouton "Ouvrir Todo-list"
+
+
+**Scènario nominal 2:**
+### En tant que bénévole, je veux voir mes évenements sur mon agenda
+
+1. Etant sur la page Tableau de bord
+2. Je peux voir mon calendrier à gauche de mon écran
+3. Je veux accéder à la page de mon calendrier 
+4. Je clique sur le bouton "Ouvrir calendrier"
+5. Je suis sur mon calendrier 
+
+**Scènario alternative 1:**
+### L'utilisateur veut voir ses messages non-lus
+
+1. Etant sur la page Tableau de bord
+2. Je peux voir mes messages non-lus sur en haut à droite de mon tableau de bord
+3. Je veux aller sur ma messagerie
+4. Je clique sur la notification de mes messages non-lus
+
+**Scènario alternative 2:**
+### L'utilsateur veut voir les tâches que j'ai assignés
+
+1. Etant sur la page Tableau de bord
+2. Je peux voir mes tâchesque j'ai assigné à mes élèves sur la partie droite de mon écran
+3. Je veux accèder à ma page gestionnaire de tâches 
+4. Je clique sur le bouton "Ouvrir Todo-list"
+
+**Scènario nominal 3:**
+### L'utilisateur est sur la page Tableau de bord et veut juste regarder ses informations
+
+1. Etant sur le tableau de bord
+2. Je regarde mon calendrier, mes messages non-lus et mes tâches à finir
+3. Je veux aller sur la prochaine page, la page chat
+4. Sur la barre de navigation, je clique sur le bouton "Chat"
+5. Je suis sur la page URL/Chat
+
+
+![image](https://github.com/sarahvar/Learn-home/assets/100738177/0fb6a425-1ff1-411b-93d6-7a067462a0d3)
+
