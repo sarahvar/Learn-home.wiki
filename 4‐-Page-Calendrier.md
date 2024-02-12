@@ -39,5 +39,6 @@ En tant qu'utilisateur, je veux suppimer un évenement :
 4. Je clique sur le bouton "Supprimer"
 5. L'événement n'est plus sur mon calendrier
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/212a887e-2aa3-4141-aa89-40ab67555acd)
+![image](https://github.com/sarahvar/Learn-home/assets/100738177/244f4e0b-1365-4c47-acb9-b891d47dcb46)
+
 
