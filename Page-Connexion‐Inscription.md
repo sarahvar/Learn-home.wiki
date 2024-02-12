@@ -18,7 +18,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 5. Et que je saisis mon identité dans le champs "Nom/Prénom" 
 6. Et que je saisis mon email dans le champs "email"
 7. Et que je choisis mon mot de passe dans le champs "Mot de passe"
-8. Alors je suis inscrit(e) et accède à mon tableau de bord à l'URL/tableau-de-bord
+8. Alors je suis inscrit(e) et accède à mon tableau de bord à l'URL/tableau-de-bord.html
 
 **Scènario Alternative 1:**
 ### L'utlisateur a son mot de passe qui ne correspond pas aux critères
