@@ -63,7 +63,7 @@ Permets aux utilisateurs d'avoir un aperçu général sur le calendrier avec les
 2. Je regarde mon calendrier, mes messages non-lus et mes tâches à finir
 3. Je veux aller sur la prochaine page, la page chat
 4. Sur la barre de navigation, je clique sur le bouton "Chat"
-5. Je suis sur la page URL/Chat
+5. Je suis sur la page URL/Chat.html
 
 
 ![image](https://github.com/sarahvar/Learn-home/assets/100738177/0fb6a425-1ff1-411b-93d6-7a067462a0d3)
