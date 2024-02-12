@@ -36,5 +36,5 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 3. Sur la barre de navigation, je clique sur le bouton "Calendrier"
 4. Je suis sur la page URL/Calendrier.html
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/9ec5c8c7-2804-42de-bcb8-2d1efa831daa)
+![image](https://github.com/sarahvar/Learn-home/assets/100738177/ce98fda6-59fc-4c78-83a5-a9dc6e90e2d1)
 
