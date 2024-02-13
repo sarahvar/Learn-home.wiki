@@ -1,6 +1,3 @@
-# Page Inscription/Connexion
-
-Cette page doit permettre à l'utilisateur de pouvoir accéder au site soit en tant qu'élève soit en tant que bénévole.
 
 Objectif :
 
