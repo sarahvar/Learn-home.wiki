@@ -25,6 +25,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 2. Quand je modifie ma saisie en fonction des critères demandés
 3. Alors je suis inscrit(e) et accède à mon tableau de bord
 
+https://github.com/users/sarahvar/projects/7?pane=issue&itemId=52972235
 **Scènario Alternative 2:**
 ### L'utilisateur doit récupérer son mot de passe
 
