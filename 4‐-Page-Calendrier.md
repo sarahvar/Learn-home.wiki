@@ -50,7 +50,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
 **Scènario nominal 2:
 ### En tant qu'utilisateur veut aller sur la page suivante:
 
-1 Etant sur la page Calendrier.html
+1  Etant sur la page Calendrier.html
 2. Je veux aller sur la page suivante, la page Gestion des tâches
 3. Sur la barre de navigation, je clique sur le bouton "Gestion des tâches"
 4. Je suis sur la page URL/Gestion-des-tâches.html
