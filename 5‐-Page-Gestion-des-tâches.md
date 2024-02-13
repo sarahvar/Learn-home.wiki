@@ -47,18 +47,19 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973307
 https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973228
 
 1. Etant sur la page Gestion-des-tâches
-2 Je clique sur la tâche de l'élève, que je veux supprimer 
+2  Je clique sur la tâche de l'élève, que je veux supprimer 
 3. Puis je clique sur le bouton "Supprimer" à gauche de mon gestionnaire de tâches
 4. Une modale s'affiche 
 5. Je remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
 
 **Scènario nominal 3:**
+### En tant qu'utilisateur je veux quitter le site
 https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=53126260
 
 1. Etant sur la page de Gestion-des-tâches
 2. Je veux me deconnecter
 3. Je clique sur le bouton de deconnection tout à gauche de mon écran
-3. Je suis redirugé vers la page de connexion
+3. Je suis redirigé vers la page de connexion
 
 ![image](https://github.com/sarahvar/Learn-home/assets/100738177/bfafc1f0-fb44-401f-bb62-65526faad286)
