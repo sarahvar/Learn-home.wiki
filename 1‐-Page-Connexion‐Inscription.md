@@ -30,7 +30,8 @@ https://github.com/users/sarahvar/projects/4#card-91832184
 
 **Scènario Alternative 2:**
 ### L'utilisateur doit récupérer son mot de passe
-https://github.com/users/sarahvar/projects/7?pane=issue&itemId=52972235
+https://github.com/users/sarahvar/projects/4#card-91832183
+
 1. Etant donné que j'ai oublié mon mot de passe
 2. Quand je suis sur la page connexion/inscription
 3. Et que je clique sur le lien "mot de passe oublié ?"
