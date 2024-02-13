@@ -7,7 +7,7 @@ Permets aux utilisateurs d'avoir un aperçu général sur le calendrier avec les
 
 **Scènario nominal :**
 ### En tant qu'apprenant, je veux voir mes évenements sur mon agenda
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972261
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972455
 
 1. Etant sur la page Tableau-de-bord.html
 2. Je peux voir mon calendrier à gauche de mon écran
