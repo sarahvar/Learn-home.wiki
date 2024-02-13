@@ -42,6 +42,7 @@ https://github.com/users/sarahvar/projects/7?pane=issue&itemId=52972235
 **Scènario nominal 2:*
 ### En tant que qu'utilisateur, je veux me connecter pour accéder au site
 https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972261
+
 1.Etant donné que je suis sur la page de connection, je vois un formulaire de connection, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 2.Quand je remplis correctement les deux champs du formulaire ("identifiant" et "mot de passe")
 3.Alors j'arrive sur la page principale de l'application, en étant connecté.
