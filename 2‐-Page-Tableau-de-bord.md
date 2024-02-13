@@ -6,7 +6,7 @@ Permets aux utilisateurs d'avoir un aperçu général sur le calendrier avec les
 ## User Stories
 
 **Scènario nominal :**
-### En tant qu'apprenant, je veux voir mes évenements sur mon agenda
+### En tant qu'utilisateur, je veux voir mes évenements sur mon agenda
 https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972455
 
 1. Etant sur la page Tableau-de-bord.html
@@ -34,18 +34,10 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972410
 4. Je clique sur le bouton "Ouvrir Todo-list"
 
 
-**Scènario nominal 2:**
-### En tant qu'utilisateur, je veux voir mes évenements sur mon agenda
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972261
 
-1. Etant sur la page Tableau de bord
-2. Je peux voir mon calendrier à gauche de mon écran
-3. Je veux accéder à la page de mon calendrier 
-4. Je clique sur le bouton "Ouvrir calendrier"
-5. Je suis sur mon calendrier 
-
-**Scènario alternative 1:**
-### L'utilisateur veut voir les tâches que j'ai assignés
+**Scènario nominal 1:**
+### En tant que bénévole, je veux voir les tâches que j'ai assignés
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972455
 
 1. Etant sur la page Tableau de bord
 2. Je peux voir mes tâches que j'ai assigné à mes élèves sur la partie droite de mon écran
