@@ -55,6 +55,10 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
 3. Sur la barre de navigation, je clique sur le bouton "Gestion des tâches"
 4. Je suis sur la page URL/Gestion-des-tâches.html
 
+
+
+
+
 ![image](https://github.com/sarahvar/Learn-home/assets/100738177/244f4e0b-1365-4c47-acb9-b891d47dcb46)
 
 
