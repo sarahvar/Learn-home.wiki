@@ -48,7 +48,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
 5. L'événement n'est plus sur mon calendrier
 
 **Scènario nominal 2:**
-### En tant qu'utilisateur veut aller sur la page suivante:
+### En tant qu'utilisateur je veux aller sur la page suivante:
 
 1  Etant sur la page Calendrier.html
 2. Je veux aller sur la page suivante, la page Gestion des tâches
