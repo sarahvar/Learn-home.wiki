@@ -8,7 +8,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Scènario nominal :**
 ### L'utilisateur rejoint l'association 
-https://github.com/users/sarahvar/projects/4#card-91832184
+https://github.com/users/sarahvar/projects/4#card-91832240
 
 
 1. Etant donné que je ne suis pas encore inscrit(e)
