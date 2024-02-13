@@ -1,5 +1,5 @@
 
-https://github.com/sarahvar/Learn-home/issues/1
+
 Objectif :
 
 Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se connecter, de récupérer un mot de passe perdu...
@@ -8,6 +8,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Scènario nominal :**
 ### L'utilisateur rejoint l'association 
+https://github.com/sarahvar/Learn-home/issues/1
 
 1. Etant donné que je ne suis pas encore inscrit(e)
 2. Quand j'accède à la page connexion.html
@@ -25,10 +26,10 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 2. Quand je modifie ma saisie en fonction des critères demandés
 3. Alors je suis inscrit(e) et accède à mon tableau de bord
 
-https://github.com/users/sarahvar/projects/7?pane=issue&itemId=52972235
+
 **Scènario Alternative 2:**
 ### L'utilisateur doit récupérer son mot de passe
-
+https://github.com/users/sarahvar/projects/7?pane=issue&itemId=52972235
 1. Etant donné que j'ai oublié mon mot de passe
 2. Quand je suis sur la page connexion/inscription
 3. Et que je clique sur le lien "mot de passe oublié ?"
