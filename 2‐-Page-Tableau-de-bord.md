@@ -17,7 +17,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972455
 
 **Scènario alternative 1:**
 ### L'utilisateur veut voir ses messages non-lus
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972626
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972485
 
 1. Etant sur la page Tableau-de-bord.html
 2. Je peux voir mes messages non-lus sur en haut à droite de mon tableau de bord
