@@ -47,7 +47,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
 4. Je clique sur le bouton "Supprimer"
 5. L'événement n'est plus sur mon calendrier
 
-**Scènario nominal 2:
+**Scènario nominal 2:**
 ### En tant qu'utilisateur veut aller sur la page suivante:
 
 1  Etant sur la page Calendrier.html
