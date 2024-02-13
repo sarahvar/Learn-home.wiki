@@ -5,12 +5,14 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 
 **Scènario nominal 1:**
 ### En tant qu'utilisateur, je veux voir toutes mes tâches à finir
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973155
 
 1. Etant sur la page Gestion-des-tâches.html
 2. Alors toutes mes tâches s'affichent, avec leur description et leurs statuts
 
 **Scènario alternative 1:**
 ### En tant qu'élève, je veux me créer une tâche :
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973228
 
 1. Etant sur la page Gestion-des-tâches
 2. Je clique sur le bouton "Ajouter" en haut à gauche de ma page
@@ -20,6 +22,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 
 **Scènario alternative 2:**
 ### En tant qu'élève, je veux modifier une tâche:
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973228
 
 1. Etant sur la page Gestion-des-tâches
 2. Je clique sur la tâche que je veux modifier
@@ -40,6 +43,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 
 **Scènario nominal 2:**
 ### En tant que bénèvole, je veux créer une tâche pour un(e) de mes éléves:
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973228
 
 1. Etant sur la page Gestion-des-tâchess
 2 Je clique sur la tâche de l'élève, que je veux supprimer 
