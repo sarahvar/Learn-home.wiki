@@ -33,6 +33,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973228
 
 **Scènario alternative 3:**
 ### Etant élève, je veux supprimer une tâche:
+https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52973307
 
 1. Etant sur la page Gestion-des-tâchess
 2 Je clique sur la tâche que je veux supprimer 
