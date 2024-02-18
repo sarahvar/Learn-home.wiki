@@ -40,7 +40,9 @@ https://github.com/users/sarahvar/projects/4#card-91832183
 7. Je modifie et confirme mon mot de passe
 8. Alors je suis de retour sur la page de connection 
 
-**Scènario nominal 2:*
+
+
+*Scènario nominal 2:*
 ### En tant que qu'utilisateur, je veux me connecter pour accéder au site
 https://github.com/users/sarahvar/projects/4#card-91832181
 
