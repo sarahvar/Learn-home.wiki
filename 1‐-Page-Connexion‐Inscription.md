@@ -49,7 +49,7 @@ https://github.com/users/sarahvar/projects/4#card-91832181
 2.Quand je remplis correctement les deux champs du formulaire ("identifiant" et "mot de passe")
 3.Alors j'arrive sur la page principale de l'application, en étant connecté.
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/e66d3cbe-d2ea-4934-81c7-43c944e4bb88)
+
 
 
 
