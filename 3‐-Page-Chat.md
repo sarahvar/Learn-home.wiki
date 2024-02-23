@@ -4,7 +4,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 
 ## User Stories
 
-***Scènario nominal :***
+***Scènario nominal 1:***
 ### L'utilisateur veut ajouter un nouveau contact
 
 1. Etant sur la page Chat.html
