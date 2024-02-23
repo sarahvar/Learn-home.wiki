@@ -37,7 +37,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972410
 
 **Scènario nominal 1:**
 ### En tant que bénévole, je veux voir les tâches que j'ai assignés
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972455
+
 
 1. Etant sur la page Tableau de bord
 2. Je peux voir mes tâches que j'ai assigné à mes élèves sur la partie droite de mon écran
