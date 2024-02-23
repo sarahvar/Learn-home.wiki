@@ -9,7 +9,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 ### L'utilisateur rejoint l'association 
 
 1. Etant donné que je ne suis pas encore inscrit(e)
-2. Quand j'accède à la page connexion.html
+2. Lorsque j'accède à la page connexion.html
 3. Et que je choisis mon profil élève ou bénévole
 4. Et que je saisis ma date de naissance dans le champs "Date de naissance"
 5. Et que je saisis mon identité dans le champs "Nom/Prénom" 
