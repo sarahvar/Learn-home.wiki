@@ -16,7 +16,6 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 6. Et que je saisis mon email dans le champs "email"
 7. Et que je choisis mon mot de passe dans le champs "Mot de passe"
 8. Alors je suis inscrit(e) et accède à mon tableau de bord à l'URL/tableau-de-bord.html
-
 https://github.com/users/sarahvar/projects/4#card-91866542
 
 
@@ -26,7 +25,7 @@ https://github.com/users/sarahvar/projects/4#card-91866542
 1. Etant donné que mon mot de passe n'est pas conforme, le message d'information m'indique le format attendu 
 2. Quand je modifie ma saisie en fonction des critères demandés
 3. Alors je suis inscrit(e) et accède à mon tableau de bord
-
+https://github.com/users/sarahvar/projects/4#card-91904703
 
 ***Scènario Alternative 2:***
 ### L'utilisateur doit récupérer son mot de passe
@@ -39,7 +38,6 @@ https://github.com/users/sarahvar/projects/4#card-91866542
 6. Lorsque que je clique sur le lien
 7. Et que je modifie et confirme mon mot de passe
 8. Alors je suis de retour sur la page de connection 
-
 https://github.com/users/sarahvar/projects/4#card-91832183
 
 
@@ -51,7 +49,6 @@ https://github.com/users/sarahvar/projects/4#card-91832183
   et un lien "Mot de passe oublié ?"
 3. Lorsque je remplis correctement les deux champs du formulaire ("identifiant" et "mot de passe")
 4. Alors j'arrive sur la page principale de l'application, en étant connecté.
-
 https://github.com/users/sarahvar/projects/4#card-91832181
 
 
