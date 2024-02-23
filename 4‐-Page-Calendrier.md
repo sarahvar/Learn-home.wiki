@@ -10,6 +10,7 @@ Permets aux utilisateurs d'avoir un aperçu de son calendrier, de voir ses diff�
 1. Etant sur la page calendrier
 2. Lorque je regarde mon écran
 3. Alors tout mes événements du mois s'affiche sur le calendrier
+https://github.com/users/sarahvar/projects/4#card-91907755
 
 ***Scénario alternative 1:***
 ### En tant qu'utilisateur, je veux voir mes événements d'un autre mois :
