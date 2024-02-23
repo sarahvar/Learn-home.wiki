@@ -62,4 +62,4 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=53126260
 3. Je clique sur le bouton de deconnection tout à gauche de mon écran
 3. Je suis redirigé vers la page de connexion
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/bfafc1f0-fb44-401f-bb62-65526faad286)
+
