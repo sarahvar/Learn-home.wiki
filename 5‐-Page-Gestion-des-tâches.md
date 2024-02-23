@@ -9,6 +9,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 1. Etant sur la page Gestion-des-tâches.html
 2. Lorsque je regarde mon écran
 3. Alors toutes mes tâches s'affichent, avec leur description et leurs statuts
+https://github.com/users/sarahvar/projects/4#card-91832159
 
 ***Scènario alternative 1:***
 ### En tant qu'élève, je veux me créer une tâche :
