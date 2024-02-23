@@ -55,7 +55,7 @@ https://github.com/users/sarahvar/projects/4#card-91832251
 3. Lorsque je veux aller sur la prochaine page, la page chat
 4. Lorsque je suis sur la barre de navigation, je clique sur le bouton "Chat"
 5. Alors je suis sur la page URL/Chat.html
-
+https://github.com/users/sarahvar/projects/4#card-91866765
 
 
 
