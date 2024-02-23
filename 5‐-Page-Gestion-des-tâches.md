@@ -7,7 +7,8 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 ### En tant qu'utilisateur, je veux voir toutes mes tâches à finir
 
 1. Etant sur la page Gestion-des-tâches.html
-2. Alors toutes mes tâches s'affichent, avec leur description et leurs statuts
+2. Lorsque je regarde mon écran
+3. Alors toutes mes tâches s'affichent, avec leur description et leurs statuts
 
 **Scènario alternative 1:**
 ### En tant qu'élève, je veux me créer une tâche :
