@@ -12,6 +12,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 3. Lorsque tape le prénom et le nom de la personne que je veux ajouter
 4. Lorsque choisis la personne que je veux ajouter
 5. Alors mon nouveau contact et ajouter dans la liste de mes contacts
+https://github.com/users/sarahvar/projects/4#card-91832168
 
 ***Scènario nominal 2:***
 ### L'utilisateur veut supprimer un contact
@@ -21,6 +22,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 3. Alors une modale s'affiche, me demandant de confirmer ma suppression ou d'annuler 
 4. Lorsque je confirme la suppression du contact
 5. Alors il n'ya plus le contact que j'ai supprimer dans la liste de mes contacts
+https://github.com/users/sarahvar/projects/4#card-91832167
 
 ***Scènario nominal 3:***
 ### L'utilisateur veut écrire un message à Max
@@ -30,6 +32,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 3. Alors La liste de nos conversations s'affichent 
 4. Je peux lui envoyer un message dans la barre de message
 5. J'appuie sur le bouton à droite
+https://github.com/users/sarahvar/projects/4#card-91832170
 
 ***Scènario nominal 4:***
 ### L'utilisateur veut aller sur la page suivante
