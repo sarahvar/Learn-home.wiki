@@ -41,5 +41,4 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972626
 3. Sur la barre de navigation, je clique sur le bouton "Calendrier"
 4. Je suis sur la page URL/Calendrier.html
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/ce98fda6-59fc-4c78-83a5-a9dc6e90e2d1)
 
