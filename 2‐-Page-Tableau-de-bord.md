@@ -53,6 +53,6 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972455
 4. Sur la barre de navigation, je clique sur le bouton "Chat"
 5. Je suis sur la page URL/Chat.html
 
-![image](https://github.com/sarahvar/Learn-home/assets/100738177/ef9f1738-2e46-4c86-9de5-c2cf17f52dfd)
+
 
 
