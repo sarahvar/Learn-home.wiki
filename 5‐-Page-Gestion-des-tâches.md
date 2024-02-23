@@ -19,6 +19,7 @@ https://github.com/users/sarahvar/projects/4#card-91832159
 3. Alors Une modale s'affiche 
 4. Lorsque je remplis les champs de la modale et appuie sur le bouton "Ajouter"
 5. Alors le gestionnaire de tâches s'est actualisé avec la nouvelle tâche
+https://github.com/users/sarahvar/projects/4#card-91832158
 
 ***Scènario alternative 2:***
 ### En tant qu'élève, je veux modifier une tâche :
@@ -29,6 +30,7 @@ https://github.com/users/sarahvar/projects/4#card-91832159
 4. Un modale s'affiche
 5. Lorsque je remplis les champs de la modale et appuie sur le bouton "Modifier"
 6. Alors ma tâche a été modifier dans le gestionnaire 
+https://github.com/users/sarahvar/projects/4#card-91832158
 
 ***Scènario alternative 3:***
 ### Etant élève, je veux supprimer une tâche:
@@ -39,6 +41,7 @@ https://github.com/users/sarahvar/projects/4#card-91832159
 4. Une modale s'affiche 
 5. Lorsque je remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
+https://github.com/users/sarahvar/projects/4#card-91832156
 
 ***Scènario nominal 2:***
 ### En tant que bénèvole, je veux créer une tâche pour un(e) de mes éléves:
@@ -49,6 +52,7 @@ https://github.com/users/sarahvar/projects/4#card-91832159
 4. Une modale s'affiche 
 5. Lorsque remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
+https://github.com/users/sarahvar/projects/4#card-91832158
 
 ***Scènario nominal 3:***
 ### En tant qu'utilisateur je veux quitter le site
