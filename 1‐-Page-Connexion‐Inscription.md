@@ -7,8 +7,6 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Scènario nominal :**
 ### L'utilisateur rejoint l'association 
-https://github.com/users/sarahvar/projects/4#card-91832455
-
 
 1. Etant donné que je ne suis pas encore inscrit(e)
 2. Quand j'accède à la page connexion.html
@@ -29,7 +27,6 @@ https://github.com/users/sarahvar/projects/4#card-91832455
 
 **Scènario Alternative 2:**
 ### L'utilisateur doit récupérer son mot de passe
-https://github.com/users/sarahvar/projects/4#card-91832183
 
 1. Etant donné que j'ai oublié mon mot de passe
 2. Quand je suis sur la page connexion/inscription
@@ -43,7 +40,6 @@ https://github.com/users/sarahvar/projects/4#card-91832183
 
 **Scènario nominal 2:**
 ### En tant que qu'utilisateur, je veux me connecter pour accéder au site
-https://github.com/users/sarahvar/projects/4#card-91832181
 
 1.Etant donné que je suis sur la page de connection, 
 2.Je vois un formulaire de connection, deux boutons ("Se connecter" et "S'inscrire")
