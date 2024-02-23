@@ -3,14 +3,14 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 
 ## User Stories 
 
-**Scènario nominal 1:**
+***Scènario nominal 1:***
 ### En tant qu'utilisateur, je veux voir toutes mes tâches à finir
 
 1. Etant sur la page Gestion-des-tâches.html
 2. Lorsque je regarde mon écran
 3. Alors toutes mes tâches s'affichent, avec leur description et leurs statuts
 
-**Scènario alternative 1:**
+***Scènario alternative 1:***
 ### En tant qu'élève, je veux me créer une tâche :
 
 1. Etant sur la page Gestion-des-tâches
@@ -19,7 +19,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 4. Lorsque je remplis les champs de la modale et appuie sur le bouton "Ajouter"
 5. Alors le gestionnaire de tâches s'est actualisé avec la nouvelle tâche
 
-**Scènario alternative 2:**
+***Scènario alternative 2:***
 ### En tant qu'élève, je veux modifier une tâche :
 
 1. Etant sur la page Gestion-des-tâches
@@ -29,7 +29,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 5. Lorsque je remplis les champs de la modale et appuie sur le bouton "Modifier"
 6. Alors ma tâche a été modifier dans le gestionnaire 
 
-**Scènario alternative 3:**
+***Scènario alternative 3:***
 ### Etant élève, je veux supprimer une tâche:
 
 1. Etant sur la page Gestion-des-tâchess
@@ -39,7 +39,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 5. Lorsque je remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
 
-**Scènario nominal 2:**
+***Scènario nominal 2:***
 ### En tant que bénèvole, je veux créer une tâche pour un(e) de mes éléves:
 
 1. Etant sur la page Gestion-des-tâches
@@ -49,7 +49,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 5. Lorsque remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
 
-**Scènario nominal 3:**
+***Scènario nominal 3:***
 ### En tant qu'utilisateur je veux quitter le site
 
 1. Etant sur la page de Gestion-des-tâches
