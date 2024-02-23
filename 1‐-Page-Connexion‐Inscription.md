@@ -25,7 +25,7 @@ https://github.com/users/sarahvar/projects/4#card-91866542
 1. Etant donné que mon mot de passe n'est pas conforme, le message d'information m'indique le format attendu 
 2. Quand je modifie ma saisie en fonction des critères demandés
 3. Alors je suis inscrit(e) et accède à mon tableau de bord
-https://github.com/users/sarahvar/projects/4#card-91904703
+ https://github.com/users/sarahvar/projects/4#card-91904703
 
 ***Scènario Alternative 2:***
 ### L'utilisateur doit récupérer son mot de passe
