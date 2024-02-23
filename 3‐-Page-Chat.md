@@ -6,7 +6,6 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 
 **Scènario nominal :**
 ### L'utilisateur veut ajouter un nouveau contact
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972672
 
 1. Etant sur la page Chat.html
 2. Je clique sur le bouton "+" au dessus de "nouveaux contacts"
@@ -16,7 +15,6 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972672
 
 **Scènario nominal 2:**
 ### L'utilisateur veut supprimer un contact
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972733
 
 1. Etant sur la page Chat.html
 2. Je clique sur la poubelle à droite de la photo du profil que je veux supprimer
@@ -26,7 +24,7 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972733
 
 **Scènario nominal 3:**
 ### L'utilisateur veut écrire un message à Max
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972626 
+
 1. Etant sur la page Chat.html
 2. Je clique sur la photo de profil de Max
 3. La liste de nos conversations s'affichent 
