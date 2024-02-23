@@ -12,7 +12,6 @@ Permets aux utilisateurs d'avoir un aperçu de son calendrier, de voir ses diff�
 
 ** Scénario alternative 1:**
 ### En tant qu'utilisateur, je veux voir mes événements d'un autre mois :
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972792
 
 1. Etant sur la page calendrier
 2. Quand je clique sur le bouton suivant ou précédent en haut du calendrier, de part et d'autre du nom du mois en cours
@@ -20,7 +19,6 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972792
 
 **Scènario alternative 2:**
 ### En tant qu'utilisateur, je veux ajouter un évenement :
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
 
 1. Etant sur la page calendrier
 2. Quand je clique sur le bouton "Ajouter" en bas à gauche de mon calendrier
@@ -30,7 +28,6 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
 
 **Scènario alternative 3:**
 ### En tant qu'utilisateur, je veux modifier un évenement :
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972848
 
 1. Etant sur la page calendrier
 2. Quand je clique sur le bouton "Modifier" en bas à côté du bouton "ajouter"
@@ -39,8 +36,8 @@ https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972848
 5. L'événement a été modifier sur mon calendrier
 
 **Scènario alternative 3:**
-### En tant qu'utilisateur, je veux suppimer un évenement :
-https://github.com/users/sarahvar/projects/7/views/1?pane=issue&itemId=52972979
+### En tant qu'utilisateur, je veux suppimer un évenement 
+
 1. Etant sur la page calendrier
 2. Quand je clique sur le bouton "Supprimer" en bas à côté du bouton "Modifier"
 3. Alors une modale s'ouvre avec un formulaire pour créer un événement et un bouton "Supprimer"
