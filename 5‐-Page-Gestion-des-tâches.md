@@ -20,6 +20,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 5. Alors le gestionnaire de tâches s'est actualisé avec la nouvelle tâche
 
 **Scènario alternative 2:**
+### En tant qu'élève, je veux modifier une tâche :
 
 1. Etant sur la page Gestion-des-tâches
 2. Lorsque je clique sur la tâche que je veux modifier
