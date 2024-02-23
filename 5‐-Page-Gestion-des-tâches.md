@@ -13,28 +13,28 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 ### En tant qu'élève, je veux me créer une tâche :
 
 1. Etant sur la page Gestion-des-tâches
-2. Je clique sur le bouton "Ajouter" en haut à gauche de ma page
-3. Une modale s'affiche 
-4. Je remplis les champs de la modale et appuie sur le bouton "Ajouter"
+2. Lorsque je clique sur le bouton "Ajouter" en haut à gauche de ma page
+3. Alors Une modale s'affiche 
+4. Lorsque je remplis les champs de la modale et appuie sur le bouton "Ajouter"
 5. Alors le gestionnaire de tâches s'est actualisé avec la nouvelle tâche
 
 **Scènario alternative 2:**
 
 1. Etant sur la page Gestion-des-tâches
-2. Je clique sur la tâche que je veux modifier
-3. Je clique sur le bouton "Modifier" à gauche de mon écran
+2. Lorsque je clique sur la tâche que je veux modifier
+3. Lorsque je clique sur le bouton "Modifier" à gauche de mon écran
 4. Un modale s'affiche
-5. Je remplis les champs de la modale et appuie sur le bouton "Modifier"
+5. Lorsque je remplis les champs de la modale et appuie sur le bouton "Modifier"
 6. Alors ma tâche a été modifier dans le gestionnaire 
 
 **Scènario alternative 3:**
 ### Etant élève, je veux supprimer une tâche:
 
 1. Etant sur la page Gestion-des-tâchess
-2 Je clique sur la tâche que je veux supprimer 
-3. Puis je clique sur le bouton "Supprimer" à gauche de mon gestionnaire de tâches
+2  Lorsque Je clique sur la tâche que je veux supprimer 
+3. Puis lorque je clique sur le bouton "Supprimer" à gauche de mon gestionnaire de tâches
 4. Une modale s'affiche 
-5. Je remplis les champs de la modale et appuie sur le bouton "Supprimer"
+5. Lorsque je remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
 
 **Scènario nominal 2:**
@@ -44,7 +44,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 2  Je clique sur la tâche de l'élève, que je veux supprimer 
 3. Puis je clique sur le bouton "Supprimer" à gauche de mon gestionnaire de tâches
 4. Une modale s'affiche 
-5. Je remplis les champs de la modale et appuie sur le bouton "Supprimer"
+5. Lorsque remplis les champs de la modale et appuie sur le bouton "Supprimer"
 6. Alors ma tâche a été supprimer de mon gestionnaire de tâches
 
 **Scènario nominal 3:**
@@ -52,7 +52,7 @@ Permettre à l'élève de se créer une tâche et au bénévole de créer des t�
 
 1. Etant sur la page de Gestion-des-tâches
 2. Je veux me deconnecter
-3. Je clique sur le bouton de deconnection tout à gauche de mon écran
-3. Je suis redirigé vers la page de connexion
+3. Lorsque je clique sur le bouton de deconnection tout à gauche de mon écran
+3. Alors Je suis redirigé vers la page de connexion
 
 
