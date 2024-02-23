@@ -4,39 +4,40 @@ Permettre aux utilisateurs (apprenants et enseignants) de communiquer avec les a
 
 ## User Stories
 
-**Scènario nominal :**
+***Scènario nominal :***
 ### L'utilisateur veut ajouter un nouveau contact
 
 1. Etant sur la page Chat.html
-2. Je clique sur le bouton "+" au dessus de "nouveaux contacts"
-3. Je tape le prénom et le nom de la personne que je veux ajouter
-4. Je choisis la personne que je veux ajouter
-5. Mon nouveau contact et ajouter dans la liste de mes contacts
+2. Lorsque je clique sur le bouton "+" au dessus de "nouveaux contacts"
+3. Lorsque tape le prénom et le nom de la personne que je veux ajouter
+4. Lorsque choisis la personne que je veux ajouter
+5. Alors mon nouveau contact et ajouter dans la liste de mes contacts
 
-**Scènario nominal 2:**
+***Scènario nominal 2:***
 ### L'utilisateur veut supprimer un contact
 
 1. Etant sur la page Chat.html
-2. Je clique sur la poubelle à droite de la photo du profil que je veux supprimer
-3. Une modale s'affiche, me demandant de confirmer ma suppression ou d'annuler 
-4. Je confirme la suppression du contact
-5. Il n'ya plus le contact que j'ai supprimer dans la liste de mes contacts
+2. Lorsque je clique sur la poubelle à droite de la photo du profil que je veux supprimer
+3. Alors une modale s'affiche, me demandant de confirmer ma suppression ou d'annuler 
+4. Lorsque je confirme la suppression du contact
+5. Alors il n'ya plus le contact que j'ai supprimer dans la liste de mes contacts
 
-**Scènario nominal 3:**
+***Scènario nominal 3:***
 ### L'utilisateur veut écrire un message à Max
 
 1. Etant sur la page Chat.html
-2. Je clique sur la photo de profil de Max
-3. La liste de nos conversations s'affichent 
+2. Lorsque je clique sur la photo de profil de Max
+3. Alors La liste de nos conversations s'affichent 
 4. Je peux lui envoyer un message dans la barre de message
 5. J'appuie sur le bouton à droite
 
-**Scènario nominal 4:**
+***Scènario nominal 4:***
 ### L'utilisateur veut aller sur la page suivante
 
 1. Etant sur la page Chat.html
-2. Je veux aller sur la page suivante, la page Calendrier
-3. Sur la barre de navigation, je clique sur le bouton "Calendrier"
-4. Je suis sur la page URL/Calendrier.html
+2. Lorsque je veux aller sur la page suivante, la page Calendrier
+3. Alors je suis jur la barre de navigation
+4. Lorsque je clique sur le bouton "Calendrier"
+4. Alors je suis sur la page URL/Calendrier.html
 
 
